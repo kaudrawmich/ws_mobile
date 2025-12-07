@@ -1,0 +1,30 @@
+[0.011s] Invoking command in '/home/julia-pinedo/ws_mobile/build/mobile_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/julia-pinedo/ws_mobile/build/mobile_robot -- -j12 -l12
+[0.079s] Invoked command in '/home/julia-pinedo/ws_mobile/build/mobile_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/julia-pinedo/ws_mobile/build/mobile_robot -- -j12 -l12
+[0.090s] Invoking command in '/home/julia-pinedo/ws_mobile/build/mobile_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/julia-pinedo/ws_mobile/build/mobile_robot
+[0.102s] -- Install configuration: ""
+[0.103s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/launch
+[0.103s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/launch/world_launcher.launch.py
+[0.103s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/launch/test_launch.launch.py
+[0.103s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/model
+[0.103s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/model/push_box.sdf
+[0.103s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/model/robot.xacro
+[0.103s] -- Installing: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/model/arena.world
+[0.104s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/model/robot.gazebo
+[0.104s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/parameters
+[0.104s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/parameters/bridge_parameters.yaml
+[0.104s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/ament_index/resource_index/package_run_dependencies/mobile_robot
+[0.104s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/ament_index/resource_index/parent_prefix_path/mobile_robot
+[0.104s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/environment/ament_prefix_path.sh
+[0.104s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/environment/ament_prefix_path.dsv
+[0.104s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/environment/path.sh
+[0.104s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/environment/path.dsv
+[0.105s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/local_setup.bash
+[0.105s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/local_setup.sh
+[0.105s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/local_setup.zsh
+[0.105s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/local_setup.dsv
+[0.105s] -- Installing: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/package.dsv
+[0.105s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/ament_index/resource_index/packages/mobile_robot
+[0.105s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/cmake/mobile_robotConfig.cmake
+[0.105s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/cmake/mobile_robotConfig-version.cmake
+[0.106s] -- Up-to-date: /home/julia-pinedo/ws_mobile/install/mobile_robot/share/mobile_robot/package.xml
+[0.107s] Invoked command in '/home/julia-pinedo/ws_mobile/build/mobile_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/julia-pinedo/ws_mobile/build/mobile_robot
