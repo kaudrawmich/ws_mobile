@@ -22,7 +22,7 @@ def generate_launch_description():
     # xacro → URDF
     robotDescription = xacro.process_file(pathModelFile).toxml()
 
-    # Gazebo environment variables (CRITICAL: use 'model' not 'models')
+    # Gazebo environment variables 
     set_gz = SetEnvironmentVariable(
         name='GZ_SIM_RESOURCE_PATH',
         value=[
@@ -33,7 +33,7 @@ def generate_launch_description():
             os.path.join(pkg_share, 'model'),
         ],
     )
-    set_ign = SetEnvironmentVariable(  # compatibility
+    set_ign = SetEnvironmentVariable(  # For compatibility
         name='IGN_GAZEBO_RESOURCE_PATH',
         value=[
             EnvironmentVariable('IGN_GAZEBO_RESOURCE_PATH', default_value=''),
@@ -71,7 +71,7 @@ def generate_launch_description():
         output='screen',
     )
 
-    # Spawn box from its SDF file (CORRECTED PATH)
+    # Spawn box from its SDF file 
     box_sdf = os.path.join(pkg_share, 'model', 'push_box.sdf')
     spawnBoxNodeGazebo = Node(
         package='ros_gz_sim',
@@ -95,7 +95,7 @@ def generate_launch_description():
         parameters=[{'robot_description': robotDescription, 'use_sim_time': True}],
     )
 
-    # Bridge config (CORRECTED PATH)
+    # Bridge config
     bridge_params = os.path.join(pkg_share, 'parameters', 'bridge_parameters.yaml')
     start_gazebo_ros_bridge_cmd = Node(
         package='ros_gz_bridge',
